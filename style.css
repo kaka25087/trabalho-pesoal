@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+body{
+  background-image: url(ef5208c8d175f3cbbeed1cdf66627889db87b3b2.png);
+}
+.cima header{
+  display: flex;
+align-items: center;
+}
+.cima ul{
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.cima header ul li a{
+  color: #fff;
+  display: flex;
+  text-decoration: none;
+  
+}
